@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "provider": "notion",
+  "mode": "page_scoped_internal_integration",
+  "parent_page": {
+    "title": "__NOTION_PAGE_TITLE__",
+    "page_id": "__NOTION_PAGE_ID__",
+    "url": "__NOTION_PAGE_URL__"
+  },
+  "allowed_page_ids": [
+    "__NOTION_PAGE_ID__"
+  ],
+  "subpage": {
+    "create_one_per_run": true,
+    "title_format": "YYYY-MM-DD — N papers",
+    "paper_count_definition": "qualifying primary papers only",
+    "body_template": "config/notion-template.md"
+  },
+  "automatic_publishing_enabled": false,
+  "connection_status": "pending_token_verification",
+  "notion_api_version": "2026-03-11",
+  "credential": {
+    "source": "macos_keychain",
+    "service": "__KEYCHAIN_SERVICE__",
+    "environment_fallback": "__ENV_TOKEN_NAME__",
+    "stored_in_project": false
+  },
+  "browser_fallback_allowed": false,
+  "notes": "Use only the dedicated integration shared directly with this parent page. Never use a signed-in browser session as the recurring delivery mechanism."
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-watcher"
+version = "0.1.0"
+description = "Generate page-scoped, configurable weekly literature-watch projects for Codex."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+paper-watcher = "paper_watcher.scaffold:main"
+
+[tool.setuptools]
+packages = ["paper_watcher"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+paper_watcher = [
+  "templates/*",
+  "templates/.gitignore",
+  "templates/.codex/*",
+  "templates/config/*",
+  "templates/data/*",
+  "templates/outputs/notion/*",
+  "templates/outputs/reports/*",
+  "templates/scripts/*",
+  "templates/tests/*"
+]

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "topic": "__WATCH_TOPIC__",
+  "journals": [],
+  "preprint_lanes": [],
+  "discovery_indexes": [
+    {
+      "name": "PubMed",
+      "role": "journal and date fallback",
+      "active": true
+    },
+    {
+      "name": "Europe PMC",
+      "role": "journal, preprint, and date fallback",
+      "active": true
+    },
+    {
+      "name": "Crossref",
+      "role": "bibliographic metadata repair only",
+      "active": true
+    }
+  ],
+  "context_sources": [],
+  "source_object_examples": {
+    "journal": {
+      "name": "Example Journal",
+      "tier": "core",
+      "publisher": "Example Publisher",
+      "feed_url": "https://example.org/feed.xml",
+      "primary_route": "publisher RSS",
+      "fallback_route": "PubMed exact-journal and date query",
+      "active": false
+    },
+    "preprint_lane": {
+      "name": "bioRxiv",
+      "categories": [
+        "neuroscience"
+      ],
+      "api_url": "https://api.biorxiv.org",
+      "primary_route": "date-based API",
+      "fallback_route": "Europe PMC preprint query",
+      "active": false
+    },
+    "context_source": {
+      "name": "Consensus",
+      "role": "optional synthesis after discovery; never evidence of coverage completeness",
+      "active": false
+    }
+  }
+}
+

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "missing_value": "Not reported",
+  "unverified_value": "Requires full-text verification",
+  "fields": [
+    "title",
+    "authors",
+    "journal_or_preprint_server",
+    "first_online_date",
+    "publication_status",
+    "doi_or_persistent_identifier",
+    "source_link",
+    "topic_relevance",
+    "study_design",
+    "methods_and_technologies",
+    "biological_sample_count",
+    "other_experimental_units",
+    "main_finding",
+    "evidence_level"
+  ],
+  "sample_count_rule": "Keep biological samples or participants separate from sections, regions, ROIs, fields of view, cells, spots, and technical replicates.",
+  "custom_fields": []
+}
+

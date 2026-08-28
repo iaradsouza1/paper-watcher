@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "slug": "__WATCH_SLUG__",
+  "name": "__WATCH_NAME__",
+  "topic": "__WATCH_TOPIC__",
+  "cadence": "weekly",
+  "weekly_overlap_days": 8,
+  "status": "draft",
+  "created_on": "__CREATED_DATE__"
+}
+

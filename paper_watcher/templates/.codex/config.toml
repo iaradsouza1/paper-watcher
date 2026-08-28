@@ -1,0 +1,7 @@
+# Weekly discovery and the page-locked Notion publisher require outbound access.
+# File writes remain restricted to this watch workspace.
+sandbox_mode = "workspace-write"
+
+[sandbox_workspace_write]
+network_access = true
+
